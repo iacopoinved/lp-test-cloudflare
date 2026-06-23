@@ -8,6 +8,7 @@
  * Learn more at https://developers.cloudflare.com/workers/
  */
 
+// This is a test
 export default {
   async fetch(request, env, ctx) {
     // You can view your logs in the Observability dashboard
